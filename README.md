@@ -12,7 +12,6 @@ Currently, I'm strengthening my Python programming, Data Structures and Algorith
 
 - 🎓 B.Tech Computer Science Engineering — College of Engineering Chengannur
 - 💻 Interested in Python development, AI, and software engineering
-- 🌱 Currently learning Python, DSA, and machine learning fundamentals
 - 🛠️ Working on AI-based projects and improving my development skills
 - 🎯 Goal: Build practical projects and start my career as a software engineer
 - 📍 Kerala, India
